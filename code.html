@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ismail Super Store</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 0; padding: 0; background-color: #f4f4f4; }
+        header { background-color: #007bff; color: white; text-align: center; padding: 20px; }
+        .container { max-width: 1200px; margin: 0 auto; padding: 20px; }
+        .category { margin-bottom: 40px; }
+        .category h2 { color: #333; border-bottom: 2px solid #007bff; padding-bottom: 10px; }
+        .products { display: flex; flex-wrap: wrap; gap: 20px; }
+        .product { background: white; border: 1px solid #ddd; padding: 15px; width: calc(25% - 20px); box-sizing: border-box; text-align: center; }
+        @media (max-width: 768px) { .product { width: calc(50% - 20px); } }
+        footer { background-color: #333; color: white; text-align: center; padding: 10px; margin-top: 20px; }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Welcome to Ismail Super Store</h1>
+        <p>Your one-stop shop for fresh groceries, personal care, and more!</p>
+    </header>
+    
+    <div class="container">
+        <div class="category">
+            <h2>🛒 Food & Groceries</h2>
+            <div class="products">
+                <div class="product"><h3>Rice</h3><p>$5.99 per kg</p><img src="https://images.unsplash.com/photo-1586201375761-83865001e31c?w=150&h=150&fit=crop" alt="Rice"></div>
+                <div class="product"><h3>Flour</h3><p>$3.49 per kg</p><img src="https://images.unsplash.com/photo-1578662996442-48f60103fc96?w=150&h=150&fit=crop" alt="Flour"></div>
+                <div class="product"><h3>Sugar</h3><p>$2.99 per kg</p><img src="https://images.unsplash.com/photo-1558642452-9d2a7deb7f62?w=150&h=150&fit=crop" alt="Sugar"></div>
+                <div class="product"><h3>Cooking Oil</h3><p>$7.99 per liter</p><img src="https://images.unsplash.com/photo-1474979266404-7eaacbcd87c5?w=150&h=150&fit=crop" alt="Cooking Oil"></div>
+                <div class="product"><h3>Salt</h3><p>$1.49 per kg</p><img src="https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?w=150&h=150&fit=crop" alt="Salt"></div>
+                <div class="product"><h3>Lentils (Daal)</h3><p>$4.99 per kg</p><img src="https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?w=150&h=150&fit=crop" alt="Lentils"></div>
+                <div class="product"><h3>Spices (Turmeric, Chili, Cumin)</h3><p>$2.99 per pack</p><img src="https://images.unsplash.com/photo-1596040033229-a9821ebd058d?w=150&h=150&fit=crop" alt="Spices"></div>
+                <div class="product"><h3>Chips (Lays, Kurkure)</h3><p>$1.99 per pack</p><img src="https://images.unsplash.com/photo-1566479179814-8463c4e0e4db?w=150&h=150&fit=crop" alt="Chips"></div>
+                <div class="product"><h3>Biscuits (Oreo, Tuc)</h3><p>$2.49 per pack</p><img src="https://images.unsplash.com/photo-1558961363-fa8fdf82db35?w=150&h=150&fit=crop" alt="Biscuits"></div>
+                <div class="product"><h3>Chocolates (KitKat, Dairy Milk)</h3><p>$1.99 per bar</p><img src="https://images.unsplash.com/photo-1549007994-cb92caebd54b?w=150&h=150&fit=crop" alt="Chocolates"></div>
+                <div class="product"><h3>Nuts & Dry Fruits</h3><p>$9.99 per kg</p><img src="https://images.unsplash.com/photo-1578662996442-48f60103fc96?w=150&h=150&fit=crop" alt="Nuts"></div>
+                <div class="product"><h3>Milk</h3><p>$3.49 per gallon</p><img src="https://images.unsplash.com/photo-1550583724-b2692b85b150?w=150&h=150&fit=crop" alt="Milk"></div>
+                <div class="product"><h3>Juices (Nestlé, Slice)</h3><p>$2.99 per bottle</p><img src="https://images.unsplash.com/photo-1622597467836-f3285f2131b8?w=150&h=150&fit=crop" alt="Juices"></div>
+                <div class="product"><h3>Soft Drinks (Coke, Pepsi)</h3><p>$1.49 per can</p><img src="https://images.unsplash.com/photo-1581006852262-e4307cf6283a?w=150&h=150&fit=crop" alt="Soft Drinks"></div>
+                <div class="product"><h3>Bottled Water</h3><p>$0.99 per bottle</p><img src="https://images.unsplash.com/photo-1559839914-17aae19cec41?w=150&h=150&fit=crop" alt="Water"></div>
+                <div class="product"><h3>Frozen Paratha</h3><p>$4.99 per pack</p><img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ca4b?w=150&h=150&fit=crop" alt="Frozen Paratha"></div>
+                <div class="product"><h3>Nuggets</h3><p>$5.99 per pack</p><img src="https://images.unsplash.com/photo-1562967914-608f82629710?w=150&h=150&fit=crop" alt="Nuggets"></div>
+                <div class="product"><h3>French Fries</h3><p>$3.49 per pack</p><img src="https://images.unsplash.com/photo-1573080496219-bb080dd4f877?w=150&h=150&fit=crop" alt="French Fries"></div>
+                <div class="product"><h3>Ice Cream</h3><p>$4.99 per tub</p><img src="https://images.unsplash.com/photo-1497034825429-c343d7c6a68f?w=150&h=150&fit=crop" alt="Ice Cream"></div>
+            </div>
+        </div>
+
+        <div class="category">
+            <h2>🧴 Personal Care</h2>
+            <div class="products">
+                <div class="product"><h3>Shampoo (Head & Shoulders)</h3><p>$4.99 per bottle</p><img src="https://images.unsplash.com/photo-1556228720-195a672e8a03?w=150&h=150&fit=crop" alt="Shampoo"></div>
+                <div class="product"><h3>Soap (Lux, Dove)</h3><p>$2.49 per bar</p><img src="https://images.unsplash.com/photo-1584464491033-06628f3a6b7b?w=150&h=150&fit=crop" alt="Soap"></div>
+                <div class="product"><h3>Toothpaste (Colgate)</h3><p>$3.99 per tube</p><img src="https://images.unsplash.com/photo-1559599101-f09722fb4948?w=150&h=150&fit=crop" alt="Toothpaste"></div>
+                <div class="product"><h3>Deodorant / Perfume</h3><p>$5.99 per bottle</p><img src="https://images.unsplash.com/photo-1592945403244-b3fbafd7f539?w=150&h=150&fit=crop" alt="Deodorant"></div>
+                <div class="product"><h3>Lotion / Cream</h3><p>$6.99 per bottle</p><img src="https://images.unsplash.com/photo-1556228720-195a672e8a03?w=150&h=150&fit=crop" alt="Lotion"></div>
+                <div class="product"><h3>Razor / Shaving Cream</h3><p>$3.49 per pack</p><img src="https://images.unsplash.com/photo-1621605815971-fbc98d665033?w=150&h=150&fit=crop" alt="Razor"></div>
+            </div>
+        </div>
+
+        <div class="category">
+            <h2>🧼 Home & Cleaning</h2>
+            <div class="products">
+                <div class="product"><h3>Laundry Detergent (Surf Excel)</h3><p>$7.99 per bottle</p><img src="https://images.unsplash.com/photo-1584464491033-06628f3a6b7b?w=150&h=150&fit=crop" alt="Detergent"></div>
+                <div class="product"><h3>Dishwashing Liquid (Vim)</h3><p>$4.49 per bottle</p><img src="https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?w=150&h=150&fit=crop" alt="Dishwashing"></div>
+                <div class="product"><h3>Floor Cleaner (Dettol)</h3><p>$5.99 per bottle</p><img src="https://images.unsplash.com/photo-1584464491033-06628f3a6b7b?w=150&h=150&fit=crop" alt="Floor Cleaner"></div>
+                <div class="product"><h3>Tissue Paper / Toilet Rolls</h3><p>$3.99 per pack</p><img src="https://images.unsplash.com/photo-1585435557343-3b092031e2bb?w=150&h=150&fit=crop" alt="Tissue"></div>
+                <div class="product"><h3>Trash Bags</h3><p>$2.99 per pack</p><img src="https://images.unsplash.com/photo-1611284446314-60a58ac0deb9?w=150&h=150&fit=crop" alt="Trash Bags"></div>
+            </div>
+        </div>
+
+        <div class="category">
+            <h2>🧃 Kitchen & Household</h2>
+            <div class="products">
+                <div class="product"><h3>Plates, Cups, Spoons</h3><p>$9.99 per set</p><img src="https://images.unsplash.com/photo-1578662996442-48f60103fc96?w=150&h=150&fit=crop" alt="Plates"></div>
+                <div class="product"><h3>Non-Stick Pans, Pots</h3><p>$19.99 per set</p><img src="https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?w=150&h=150&fit=crop" alt="Pans"></div>
+                <div class="product"><h3>Plastic Containers</h3><p>$4.99 per set</p><img src="https://images.unsplash.com/photo-1585435557343-3b092031e2bb?w=150&h=150&fit=crop" alt="Containers"></div>
+                <div class="product"><h3>Aluminum Foil & Cling Film</h3><p>$3.49 per roll</p><img src="https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?w=150&h=150&fit=crop" alt="Foil"></div>
+                <div class="product"><h3>Matches & Lighters</h3><p>$1.99 per pack</p><img src="https://images.unsplash.com/photo-1596040033229-a9821ebd058d?w=150&h=150&fit=crop" alt="Matches"></div>
+            </div>
+        </div>
+
+        <div class="category">
+            <h2>👕 Clothing & Accessories</h2>
+            <div class="products">
+                <div class="product"><h3>T-Shirts</h3><p>$9.99 each</p><img src="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=150&h=150&fit=crop" alt="T-Shirts"></div>
+                <div class="product"><h3>Jeans</h3><p>$29.99 each</p><img src="https://images.unsplash.com/photo-1542272604-787c3835535d?w=150&h=150&fit=crop" alt="Jeans"></div>
+                <div class="product"><h3>Socks</h3><p>$4.99 per pair</p><img src="https://images.unsplash.com/photo-1586350977771-b3b0abd50c82?w=150&h=150&fit=crop" alt="Socks"></div>
+                <div class="product"><h3>Underwear</h3><p>$5.99 per piece</p><img src="https://images.unsplash.com/photo-1586350977771-b3b0abd50c82?w=150&h=150&fit=crop" alt="Underwear"></div>
+                <div class="product"><h3>Towels & Bed Sheets</h3><p>$14.99 per set</p><img src="https://images.unsplash.com/photo-1586023492125-27b2c045efd7?w=150&h=150&fit=crop" alt="Towels"></div>
+            </div>
+        </div>
+
+        <div class="category">
+            <h2>🧸 Baby & Kids</h2>
+            <div class="products">
+                <div class="product"><h3>Baby Diapers (Pampers)</h3><p>$12.99 per pack</p><img src="https://images.unsplash.com/photo-1555252333-9f8e92e65df9?w=150&h=150&fit=crop" alt="Diapers"></div>
+                <div class="product"><h3>Baby Lotion / Powder</h3><p>$6.99 per bottle</p><img src="https://images.unsplash.com/photo-1556228720-195a672e8a03?w=150&h=150&fit=crop" alt="Baby Lotion"></div>
+                <div class="product"><h3>Toys</h3><p>$9.99 each</p><img src="https://images.unsplash.com/photo-1558877385-1199c1af4e2f?w=150&h=150&fit=crop" alt="Toys"></div>
+                <div class="product"><h3>Milk Formula</h3><p>$19.99 per can</p><img src="https://images.unsplash.com/photo-1550583724-b2692b85b150?w=150&h=150&fit=crop" alt="Formula"></div>
+            </div>
+        </div>
+
+        <div class="category">
+            <h2>💊 Pharmacy & Health</h2>
+            <div class="products">
+                <div class="product"><h3>Painkillers (Panadol)</h3><p>$4.99 per pack</p><img src="https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?w=150&h=150&fit=crop" alt="Painkillers"></div>
+                <div class="product"><h3>Vitamins</h3><p>$9.99 per bottle</p><img src="https://images.unsplash.com/photo-1559757148-5c350d0d3c56?w=150&h=150&fit=crop" alt="Vitamins"></div>
+                <div class="product"><h3>First Aid Items (Bandages)</h3><p>$3.49 per kit</p><img src="https://images.unsplash.com/photo-1559757148-5c350d0d3c56?w=150&h=150&fit=crop" alt="First Aid"></div>
+                <div class="product"><h3>Hand Sanitizer</h3><p>$2.99 per bottle</p><img src="https://images.unsplash.com/photo-1584464491033-06628f3a6b7b?w=150&h=150&fit=crop" alt="Sanitizer"></div>
+            </div>
+        </div>
+
+        <div class="category">
+            <h2>🖥️ Electronics</h2>
+            <div class="products">
+                <div class="product"><h3>Mobile Phones</h3><p>$199.99 each</p><img src="https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?w=150&h=150&fit=crop" alt="Phones"></div>
+                <div class="product"><h3>Chargers & Cables</h3><p>$9.99 per set</p><img src="https://images.unsplash.com/photo-1586953208448-b95a79798f07?w=150&h=150&fit=crop" alt="Chargers"></div>
+                <div class="product"><
